@@ -83,4 +83,3 @@ answer = generator(prompt_with_context, max_new_tokens=150, do_sample=False)
 ## Author
 
 Navyasri Ginjupalli
-# RAG-Based-Document-Question-Answering-System-
